@@ -1,8 +1,8 @@
 ### Minestrone Soup
 
 **Servings:** 6
-**Per serving:** 435 cal | 27g protein | 25g fat | 27g carbs
-**Per 100g:** 99 cal | 6g protein | 6g fat | 6g carbs (~440g per serving)
+**Per serving:** 456 cal | 26g protein | 29g fat | 27g carbs
+**Per 100g:** 104 cal | 6g protein | 7g fat | 6g carbs (~440g per serving)
 
 A simple, hearty minestrone with kidney beans, zucchini, and Rao's marinara.
 
@@ -17,8 +17,8 @@ A simple, hearty minestrone with kidney beans, zucchini, and Rao's marinara.
 - 907g (32 oz) Kirkland chicken bone broth
 - 56g (1/2 cup) Carbe Diem elbow pasta
 - 1 medium zucchini, chopped
-- Rao's Marinara (24 oz bottle)
-- 1 can (15 oz) kidney beans, drained
+- 680g (24 oz) marinara sauce (Rao's)
+- 255g kidney beans, drained and rinsed (1 can, 15 oz)
 - Sea salt and black pepper to taste
 - Parmesan for serving (optional)
 

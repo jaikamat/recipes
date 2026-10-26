@@ -295,6 +295,9 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   'kidney bean': { cal: 112, p: 7, f: 0.4, c: 19, piece: 255 }, // drained; piece = drained 15oz can
   chickpea: { cal: 139, p: 7.5, f: 2.4, c: 21, piece: 250 }, // drained; piece = drained can
   'chili bean': { cal: 92, p: 4.6, f: 0.8, c: 16, piece: 454, lowConfidence: true },
+  // Canned, drained and rinsed; piece = drained 15oz can, as for kidney bean.
+  'black bean': { cal: 91, p: 6, f: 0.3, c: 16.6, piece: 255 },
+  'pinto bean': { cal: 97, p: 5.9, f: 0.8, c: 17.8, piece: 255 },
   "bush's chili magic white chili starter": {
     cal: 46,
     p: 2.4,
