@@ -25,7 +25,7 @@ _Miso peanut broth:_
 - 1 tsp red pepper flakes
 - 1 TBSP chili crisp (sub for red curry paste; add more to taste)
 - 34g (2 TBSP) white miso (shiro)
-- 24g (4 TBSP) peanut butter powder
+- 24g (3 TBSP) peanut butter powder
 - 12g (1 TBSP) granulated sugar
 - 2 TBSP light soy sauce
 - 10ml (2 tsp) rice vinegar

@@ -111,7 +111,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   'peanut butter': { cal: 588, p: 25, f: 50, c: 20 },
   'raw almond butter': { cal: 614, p: 21, f: 56, c: 19 },
   'pbfit peanut butter powder': { cal: 437, p: 50, f: 12.5, c: 31 },
-  'peanut butter powder': { cal: 437, p: 50, f: 12.5, c: 31, density: 0.4 },
+  'peanut butter powder': { cal: 437, p: 50, f: 12.5, c: 31, density: 0.54 }, // PBfit: 16g per 2 TBSP
 
   // ---- Grains, flours, starches ------------------------------------------
   '00 flour': { cal: 364, p: 11, f: 1, c: 76, density: 0.53 },
