@@ -21,7 +21,6 @@ and the fruit.
 - 95ml (1/3 cup + 1 TBSP) water, plus more for adjusting
 - 52g (2 large) medjool dates, pitted
 - 20g (1/4 cup) rolled oats
-- 15ml (1 TBSP) lemon juice
 - 30g (2 TBSP) coconut milk
 - 1 tsp vanilla extract
 - 1 tsp cinnamon
@@ -31,7 +30,7 @@ and the fruit.
 
 1. Combine the apples, pumpkin puree, water, dates, and oats in a 3-quart saucepan. Bring to a simmer over medium heat, then cover, drop to low, and cook 12-15 minutes — the apples should collapse under the back of a spoon and the dates should be soft enough to smear
 
-2. Pull the pot off the heat and stir in the lemon juice, coconut milk, vanilla, cinnamon, and nutmeg. Let it sit uncovered for 10 minutes so it stops steaming, which keeps hot purée from climbing the blender lid
+2. Pull the pot off the heat and stir in the coconut milk, vanilla, cinnamon, and nutmeg. Let it sit uncovered for 10 minutes so it stops steaming, which keeps hot purée from climbing the blender lid
 
 3. Blend on high for 60-90 seconds, until there is no fleck of apple skin or grain of oat left. This is a pouch, not an applesauce — anything short of completely smooth will read as gritty to a kid
 
