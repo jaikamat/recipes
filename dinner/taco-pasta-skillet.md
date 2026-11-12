@@ -1,19 +1,18 @@
 ### Taco Pasta Skillet
 
 **Servings:** 4
-**Per serving:** 561 cal | 44g protein | 29g fat | 55g carbs
-**Per 100g:** 139 cal | 11g protein | 7g fat | 14g carbs (~404g per serving)
+**Per serving:** 537 cal | 48g protein | 24g fat | 55g carbs
+**Per 100g:** 124 cal | 11g protein | 6g fat | 13g carbs (~433g per serving)
 
 **Ingredients:**
 
 - 30ml (2 TBSP) olive oil
 - 10g garlic paste
 - 1/2 onion, diced
-- 454g (1 lb) ground turkey (taco seasoned) or ground turkey + low-sodium taco seasoning packet
+- 680g (1.5 lb) ground turkey (taco seasoned) or ground turkey + low-sodium taco seasoning packet
 - 480ml (2 cups) Kirkland chicken bone broth
 - 538g (19oz) can red enchilada sauce
 - 227g (8oz, about 2.5 cups) Carbe Diem elbow pasta
-- 113g (1 cup) cheddar (Kerrygold Reserve)
 - 60g (2 cups) spinach
 - Pinch of sea salt
 
@@ -25,7 +24,7 @@
 4. Bring to a boil, then reduce heat to low and cover
 5. Cook covered for about 15 minutes. Add spinach partway through
 6. Remove lid and simmer for an additional 5 minutes until pasta is tender and sauce has reduced
-7. Remove from heat and stir in the shredded cheddar
+7. Remove from heat and let rest for a few minutes to thicken
 
 **Freeze:** Portion into containers after cooling. Pasta may soften slightly upon reheating.
 
