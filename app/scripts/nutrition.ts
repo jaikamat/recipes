@@ -424,6 +424,11 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   cumin: { cal: 375, p: 18, f: 22, c: 44, density: 0.5 },
   'cumin seed': { cal: 375, p: 18, f: 22, c: 44, density: 0.5 },
   'ground cumin': { cal: 375, p: 18, f: 22, c: 44, density: 0.5 },
+  'ground turmeric': { cal: 312, p: 9.7, f: 3.3, c: 67, density: 0.45 },
+  // Aleppo pepper — semi-dried, oily flakes; approximated from red pepper flakes
+  'aleppo pepper': { cal: 300, p: 12, f: 15, c: 55, density: 0.4, lowConfidence: true },
+  // za'atar — thyme/oregano, sumac, sesame, often salt; blends vary
+  "za'atar": { cal: 300, p: 10, f: 15, c: 45, density: 0.4, lowConfidence: true },
   'fennel seed': { cal: 345, p: 15.8, f: 14.9, c: 52.3, density: 0.42 },
   'ground coriander': { cal: 298, p: 12, f: 18, c: 55, density: 0.4 },
   'coriander powder': { cal: 298, p: 12, f: 18, c: 55, density: 0.4 },
