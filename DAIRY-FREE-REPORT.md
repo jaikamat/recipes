@@ -81,7 +81,7 @@ Dairy is a minor, swappable component — flavor stays close to the original.
 | **dinner/butter-chicken-gravy** | Butter + milk | Dairy-free butter + coconut or cashew cream. Stays rich; coconut adds slight sweetness. |
 | **dinner/apricot-chickpea-tagine** | Sour cream (lemon-cream drizzle) + butter | Dairy-free sour cream/coconut yogurt for the drizzle (or skip it — it's a garnish); oil for finishing the rice/tagine. |
 | **dinner/pesto-chicken-meatballs** | Pesto (contains parmesan) + parmesan | Use a **dairy-free pesto** (or homemade with nutritional yeast) and drop the added parm. |
-| **dinner/turkey-meatballs-with-stuffing** | Parmesan + boxed stuffing (often buttery) | Dairy-free stuffing + omit parm / nutritional yeast. Check stuffing label. |
+| **dinner/turkey-cornbread-stuffing-meatballs** | Parmesan + cornbread stuffing (usually butter, often milk) | Dairy-free cornbread stuffing + omit parm / nutritional yeast. Check stuffing label. |
 | **snacks/high-protein-cornbread** | Unflavored whey + milk | Unflavored pea protein + dairy-free milk. |
 | **snacks/no-bake-protein-bars** | Vanilla whey + chocolate chips | Vanilla pea protein + dairy-free chocolate. |
 | **snacks/rich-malty-chocolate-milk** | Milk + chocolate chips | Dairy-free milk + dairy-free chocolate. (It's a milk-based drink, but swaps cleanly.) |
@@ -168,7 +168,7 @@ Make as-is (just confirm the noted labels).
 | **dinner/butter-chicken-gravy** | Butter → DF soy-free butter/oil; milk → coconut or cashew cream. | Moderate |
 | **dinner/pesto-chicken-meatballs** | Use a DF + soy-free pesto (easiest homemade); soy-free Worcestershire; omit parm. | Moderate |
 | **dinner/chili-oil-turkey-wontons** | Soy sauce (both places) → coconut aminos; wrappers are fine. Flavor shifts but works. | Moderate |
-| **dinner/turkey-meatballs-with-stuffing** | Omit parm; needs DF **and** soy-free stuffing (scratch is simplest). | Mod–hard |
+| **dinner/turkey-cornbread-stuffing-meatballs** | Omit parm; needs DF **and** soy-free cornbread stuffing (scratch is simplest). | Mod–hard |
 | **dinner/turkey-bao-buns** | Ghee → oil; soy sauce + dark soy → coconut aminos + molasses; oyster sauce is the sticking point (find a soy-free one or sub a mushroom-based sauce). | Mod–hard |
 
 ### Tier C — Hard / fundamentally dairy or soy

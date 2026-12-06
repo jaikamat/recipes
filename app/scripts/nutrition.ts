@@ -164,6 +164,15 @@ export const NUTRITION: Record<string, NutritionEntry> = {
     density: 0.42,
     lowConfidence: true,
   },
+  // USDA "stuffing, cornbread, dry mix, prepared". Homemade cornbread
+  // dressing varies with the butter and add-ins (sausage runs higher).
+  'leftover cornbread stuffing': {
+    cal: 179,
+    p: 2.9,
+    f: 8.8,
+    c: 21.9,
+    lowConfidence: true,
+  },
 
   // ---- Sweeteners ---------------------------------------------------------
   'granulated sugar': { cal: 387, p: 0, f: 0, c: 100, density: 0.85 },
