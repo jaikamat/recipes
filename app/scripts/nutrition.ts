@@ -73,6 +73,8 @@ export const NUTRITION: Record<string, NutritionEntry> = {
 
   // ---- Dairy --------------------------------------------------------------
   'fairlife 2% ultra-filtered milk': { cal: 50, p: 5.4, f: 1.9, c: 2.5, density: 1.03 },
+  // Fairlife Fat Free label: per 240ml 80cal, 13P, 0F, 6C
+  'fairlife 0% ultra-filtered milk': { cal: 32, p: 5.3, f: 0, c: 2.4, density: 1.03 },
   'fairlife 2% ultra-filtered milk (or water)': {
     cal: 50,
     p: 5.4,
@@ -179,6 +181,8 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   'brown sugar': { cal: 380, p: 0, f: 0, c: 98, density: 0.81 },
   'coconut sugar': { cal: 375, p: 0, f: 0, c: 94, density: 0.75 },
   erythritol: { cal: 0, p: 0, f: 0, c: 0, density: 0.8 },
+  // FDA counts allulose at 0.4 kcal/g; carbs zeroed to match erythritol's net-carb treatment
+  allulose: { cal: 40, p: 0, f: 0, c: 0, density: 0.8 },
   honey: { cal: 304, p: 0.3, f: 0, c: 82, density: 1.42 },
   'maple syrup': { cal: 260, p: 0, f: 0, c: 67, density: 1.32 },
   molasses: { cal: 290, p: 0, f: 0, c: 75, density: 1.4 },

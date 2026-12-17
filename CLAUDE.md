@@ -81,8 +81,9 @@ shredded"); brands or size hints go in parentheses ("cheddar (Kerrygold
 Reserve)", "onion, diced (about 1 large)").
 
 - **Proteins/dairy:** egg, butter (never "unsalted"/"melted X"), cheddar,
-  parmesan, 0% cottage cheese, 4% cottage cheese, Fairlife 2% ultra-filtered
-  milk
+  parmesan, 0% cottage cheese, 4% cottage cheese, Fairlife 0% ultra-filtered
+  milk (the default milk for new recipes; older recipes still use Fairlife 2%
+  ultra-filtered milk)
 - **Pantry:** 00 flour (used for all flour), rolled oats, stone-ground grits,
   cornstarch, breadcrumbs, dutch process cocoa powder, chocolate chips,
   dark chocolate, granulated

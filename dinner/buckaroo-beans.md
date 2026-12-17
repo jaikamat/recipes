@@ -1,13 +1,13 @@
 ### Buckaroo Beans
 
 **Servings:** 7
-**Per serving:** 260 cal | 14g protein | 3g fat | 42g carbs
-**Per 100g:** 84 cal | 5g protein | 1g fat | 14g carbs (~310g per serving)
+**Per serving:** 320 cal | 22g protein | 3g fat | 52g carbs
+**Per 100g:** 98 cal | 7g protein | 1g fat | 16g carbs (~326g per serving)
 
 **Ingredients:**
 
 - 454g (1 lb) dried pinto beans
-- 113g (4 oz) ham, bacon, or salt pork, cut in pieces
+- 227g (8 oz) ham, diced
 - 200g onion, coarsely chopped
 - 6g garlic paste
 - 1 small bay leaf
@@ -24,9 +24,9 @@
 
 1. Rinse beans and add directly to slow cooker with all ingredients except salt and water
 2. Add water to barely cover the beans
-3. Cook on low for 8-10 hours or high for 5-6 hours, until beans are tender
-4. Add salt to taste (about 1.5 tsp) during the last 30-60 minutes of cooking to prevent tough skins
-5. Remove bay leaf before serving
+3. Cook on low for 8-12 hours or high for 5-6 hours, until beans are tender
+4. Remove the bay leaf
+5. Once the beans are cooked, taste before salting, since the ham salts the pot on its own. Stir in salt to taste, starting with about 1 tsp
 
 **Freeze:** In 1-cup portions after cooling.
 
