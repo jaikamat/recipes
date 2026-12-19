@@ -247,6 +247,16 @@ export const NUTRITION: Record<string, NutritionEntry> = {
     lowConfidence: true,
   },
   'shaoxing wine': { cal: 100, p: 0.5, f: 0, c: 5, density: 1, lowConfidence: true },
+  // Thick jarred paste (Lee Kum Kee black bean garlic style): ~30 cal per
+  // 1 TBSP (18g). The oily chili-crisp style runs far higher in fat.
+  'spicy black bean sauce': {
+    cal: 165,
+    p: 5.5,
+    f: 6,
+    c: 22,
+    density: 1.2,
+    lowConfidence: true,
+  },
   'dry white wine': { cal: 82, p: 0.1, f: 0, c: 2.6, density: 0.99 }, // pinot grigio/sauv blanc
   // Supermarket shelf-stable cooking wine (Holland House style label): per
   // 30ml — 20 cal, 1C, 190mg sodium. Salted, unlike drinking wine.
@@ -338,6 +348,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   'garlic clove': { cal: 149, p: 6.4, f: 0.5, c: 33, piece: 3 }, // per clove, minced
   'ginger paste': { cal: 80, p: 1.8, f: 0.8, c: 18, density: 1.1 },
   carrot: { cal: 41, p: 0.9, f: 0.2, c: 9.6 },
+  asparagus: { cal: 20, p: 2.2, f: 0.1, c: 3.9 }, // raw, trimmed
   'frozen pea': { cal: 77, p: 5.2, f: 0.4, c: 13.6, density: 0.61 }, // cup ~145g
   celery: { cal: 14, p: 0.7, f: 0.2, c: 3 },
   'baby carrot': { cal: 41, p: 0.9, f: 0.2, c: 9.6 },
