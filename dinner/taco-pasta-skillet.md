@@ -1,15 +1,16 @@
 ### Taco Pasta Skillet
 
 **Servings:** 4
-**Per serving:** 537 cal | 48g protein | 24g fat | 55g carbs
-**Per 100g:** 124 cal | 11g protein | 6g fat | 13g carbs (~433g per serving)
+**Per serving:** 401 cal | 41g protein | 12g fat | 57g carbs
+**Per 100g:** 102 cal | 10g protein | 3g fat | 14g carbs (~394g per serving)
 
 **Ingredients:**
 
 - 30ml (2 TBSP) olive oil
 - 10g garlic paste
 - 1/2 onion, diced
-- 680g (1.5 lb) ground turkey (taco seasoned) or ground turkey + low-sodium taco seasoning packet
+- 454g (1 lb) ground chicken breast (99% lean)
+- 37g (1 packet) taco seasoning (low-sodium)
 - 480ml (2 cups) Kirkland chicken bone broth
 - 538g (19oz) can red enchilada sauce
 - 227g (8oz, about 2.5 cups) Carbe Diem elbow pasta
@@ -18,7 +19,7 @@
 
 **Instructions:**
 
-1. Heat olive oil over medium-high to high heat. Add ground meat in an even layer and let it sit undisturbed for 2-3 minutes to get a hard sear and build fond. Flip, repeat, then break up with a wooden spoon and finish browning. If using unseasoned meat, stir in taco seasoning packet now
+1. Heat olive oil over medium-high to high heat. Add ground meat in an even layer and let it sit undisturbed for 2-3 minutes to get a hard sear and build fond. Flip, repeat, then break up with a wooden spoon and finish browning. Stir in the taco seasoning
 2. Add diced onion, garlic paste, and a pinch of salt. Reduce heat to medium-low, cover, and sweat for 3-4 minutes until onions are soft and translucent, stirring partway through
 3. Add pasta, chicken broth, and enchilada sauce to the pan. The broth will deglaze the remaining fond
 4. Bring to a boil, then reduce heat to low and cover
