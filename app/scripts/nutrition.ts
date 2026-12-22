@@ -108,6 +108,8 @@ export const NUTRITION: Record<string, NutritionEntry> = {
 
   // ---- Oils & fats --------------------------------------------------------
   'olive oil': { cal: 884, p: 0, f: 100, c: 0, density: 0.91 },
+  shortening: { cal: 884, p: 0, f: 100, c: 0, density: 0.81 },
+  'canola oil': { cal: 884, p: 0, f: 100, c: 0, density: 0.92 },
   'sesame oil': { cal: 884, p: 0, f: 100, c: 0, density: 0.92 },
   'crunchy peanut butter': { cal: 588, p: 25, f: 50, c: 20 },
   'peanut butter': { cal: 588, p: 25, f: 50, c: 20 },
@@ -379,6 +381,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   'fresh blackberry': { cal: 43, p: 1.4, f: 0.5, c: 10, density: 0.6 },
   'frozen wild blueberry': { cal: 57, p: 0.7, f: 0.3, c: 14, density: 0.65 },
   'blueberry preserve': { cal: 250, p: 0, f: 0, c: 62, density: 1.35 },
+  'apricot jam': { cal: 250, p: 0, f: 0, c: 62, density: 1.35 },
   'medjool date': { cal: 277, p: 1.8, f: 0.2, c: 75, piece: 22 }, // pitted, per date
   'frozen date paste cube': { cal: 277, p: 1.8, f: 0.2, c: 75, piece: 30 }, // ~2 TBSP cube
   applesauce: { cal: 42, p: 0.1, f: 0.1, c: 11, piece: 90 }, // piece = 90g pouch
