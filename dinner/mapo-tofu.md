@@ -1,13 +1,13 @@
 ### Mapo Tofu
 
 **Servings:** 2
-**Per serving:** 516 cal | 32g protein | 30g fat | 28g carbs
-**Per 100g:** 99 cal | 6g protein | 6g fat | 5g carbs (~520g per serving)
+**Per serving:** 524 cal | 36g protein | 32g fat | 26g carbs
+**Per 100g:** 101 cal | 7g protein | 6g fat | 5g carbs (~520g per serving)
 
 **Ingredients:**
 
 - 400g soft tofu, cut into 1-inch cubes
-- 30g ghee (high smoke point for blooming chile paste)
+- 30g avocado oil (high smoke point for blooming chile paste)
 - 125g ground turkey (93/7)
 - 40g doubanjiang (fermented bean & chile paste)
 - 15g gochugaru chile powder
@@ -27,7 +27,7 @@
 
 **Instructions:**
 
-1. Heat ghee in a large pan or pot over medium-high heat. Add ground turkey and cook, breaking it up, until browned
+1. Heat the avocado oil in a large pan or pot over medium-high heat. Add ground turkey and cook, breaking it up, until browned
 2. Add doubanjiang and gochugaru. Stir and cook for 1-2 minutes until fragrant and oil turns red
 3. Add ginger, garlic, and white parts of scallions. Cook for another minute
 4. Pour in Shaoxing wine and let it sizzle for 30 seconds
@@ -40,4 +40,4 @@
 
 **Reheat:** Warm gently in a pot over medium-low heat. Add a splash of broth if too thick.
 
-**Notes:** For a fully soy- and dairy-free version, see the Soy-Free Mapo Tofu recipe in dinner/ — egg white tofu, coconut aminos, and olive oil in place of the soft tofu, soy sauce, and ghee.
+**Notes:** For a soy-free version, see the Soy-Free Mapo Tofu recipe in dinner/ — egg white tofu, coconut aminos, and olive oil in place of the soft tofu, soy sauce, and avocado oil.

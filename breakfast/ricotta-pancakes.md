@@ -1,8 +1,8 @@
 ### Ricotta Pancakes
 
 **Servings:** 4
-**Per serving:** 265 cal | 12g protein | 13g fat | 23g carbs
-**Per 100g:** 221 cal | 10g protein | 11g fat | 19g carbs (~120g per serving)
+**Per serving:** 288 cal | 13g protein | 15g fat | 25g carbs
+**Per 100g:** 240 cal | 11g protein | 12g fat | 21g carbs (~120g per serving)
 
 **Ingredients:**
 
@@ -14,12 +14,12 @@
 - 90g Fairlife 2% ultra-filtered milk (or water)
 - 2 eggs (100g)
 - 2.5g vanilla extract
-- 28g butter, melted
+- 22g avocado oil
 
 **Instructions:**
 
 1. In a large bowl, combine flour, baking powder, baking soda, and salt
-2. In a separate bowl or blender, whisk ricotta, milk, eggs, vanilla, and melted butter until smooth
+2. In a separate bowl or blender, whisk ricotta, milk, eggs, vanilla, and avocado oil until smooth
 3. Pour wet mixture into flour bowl and whisk until just combined with no visible flour
 4. Heat a large non-stick pan or griddle over medium heat and grease once hot
 5. Pour about 60g of batter per pancake, gently spreading if needed

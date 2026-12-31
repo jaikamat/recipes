@@ -101,7 +101,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   'ricotta cheese': { cal: 174, p: 11, f: 13, c: 3 },
   'light cream cheese': { cal: 233, p: 8, f: 18, c: 8, lowConfidence: true },
   'fresh mozzarella': { cal: 280, p: 18, f: 22, c: 2 },
-  yogurt: { cal: 61, p: 3.5, f: 3.3, c: 4.7, lowConfidence: true }, // plain whole assumed
+  'nonfat greek yogurt': { cal: 59, p: 10.2, f: 0.4, c: 3.6, density: 1.03 }, // plain, USDA
   'sour cream': { cal: 198, p: 2.4, f: 19, c: 4.6 },
   butter: { cal: 717, p: 0.9, f: 81, c: 0.1, density: 0.95, piece: 113 }, // piece = 1 stick
   ghee: { cal: 900, p: 0, f: 100, c: 0, density: 0.91 },

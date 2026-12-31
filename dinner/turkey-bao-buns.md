@@ -1,7 +1,7 @@
 ### Baozi / Steamed Bao Buns 蒸包子 (Turkey + MSG)
 
 **Servings:** 16
-**Per serving:** 171 cal | 14g protein | 3g fat | 22g carbs
+**Per serving:** 177 cal | 14g protein | 3g fat | 24g carbs
 
 Pillowy steamed Chinese buns with lean turkey filling. Boosted with vital wheat gluten for extra protein and MSG for restaurant-style umami. Makes 16 buns at ~50g dough each.
 
@@ -13,7 +13,7 @@ _Dough:_
 - 60g vital wheat gluten
 - 5g sea salt
 - 7g active dry yeast
-- 14g ghee
+- 14g (1 TBSP) avocado oil
 - 275ml warm water, 110°F
 
 _Filling:_

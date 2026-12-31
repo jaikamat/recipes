@@ -4,7 +4,7 @@
 **Per serving:** 474 cal | 42g protein | 23g fat | 22g carbs
 **Per 100g:** 91 cal | 8g protein | 4g fat | 4g carbs (~520g per serving)
 
-A soy- and dairy-free take on the canonical Mapo Tofu in dinner/ — Egg White Tofu stands in for the soft tofu, coconut aminos for the soy sauce, and olive oil for the ghee. Uses a soy-free doubanjiang (fava-bean-only; check the label, many brands add soybeans).
+A soy- and dairy-free take on the canonical Mapo Tofu in dinner/ — Egg White Tofu stands in for the soft tofu, coconut aminos for the soy sauce, and olive oil for the avocado oil. Uses a soy-free doubanjiang (fava-bean-only; check the label, many brands add soybeans).
 
 **Ingredients:**
 

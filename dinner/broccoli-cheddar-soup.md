@@ -1,12 +1,12 @@
 ### Broccoli Cheddar Soup
 
 **Servings:** 4
-**Per serving:** 505 cal | 34g protein | 32g fat | 21g carbs
-**Per 100g:** 96 cal | 6g protein | 6g fat | 4g carbs (~525g per serving)
+**Per serving:** 517 cal | 35g protein | 32g fat | 25g carbs
+**Per 100g:** 98 cal | 7g protein | 6g fat | 5g carbs (~525g per serving)
 
 **Ingredients:**
 
-- 4 TBSP butter
+- 45g (about 3 1/3 TBSP) avocado oil
 - 1 onion, chopped
 - 72g carrots, chopped (about 1 large)
 - 80g celery, chopped (about 2 stalks)
@@ -24,7 +24,7 @@
 
 **Instructions:**
 
-1. Melt butter in a large pot or Dutch oven over medium heat. Add onion, carrot, celery, salt, and several grinds of pepper. Cook, stirring, for 5-7 minutes until softened. Stir in garlic and cook for another minute
+1. Heat the avocado oil in a large pot or Dutch oven over medium heat. Add onion, carrot, celery, salt, and several grinds of pepper. Cook, stirring, for 5-7 minutes until softened. Stir in garlic and cook for another minute
 2. While vegetables cook, mix 1/2c water with the roux mix. Heat the powdered roux mix in a microwave-safe bowl for 1 minute or until thickened
 3. Add milk and broth to the pot. Whisk in the heated roux mix until smooth and fully incorporated
 4. Add broccoli and mustard and stir to combine. Simmer for 15-20 minutes until broccoli is tender

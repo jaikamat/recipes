@@ -1,14 +1,14 @@
 ### Avgolemono Soup
 
 **Servings:** 8 (about 380g each)
-**Per serving:** 203 cal | 29g protein | 3g fat | 27g carbs
+**Per serving:** 202 cal | 29g protein | 3g fat | 27g carbs
 **Per 100g:** 53 cal | 8g protein | 1g fat | 7g carbs (~380g per serving)
 
 A lean, lemony Greek-style chicken and pasta soup built on unsalted bone broth. High-protein pasta and 98% fat free ground chicken breast hold a bowl right around 200 calories while still landing 29g of protein.
 
 **Ingredients:**
 
-- 14g ghee
+- 14g (1 TBSP) avocado oil
 - 110g onion, diced (about 1 medium)
 - 102g celery, diced (about 1 cup)
 - 75g carrots, diced
@@ -30,7 +30,7 @@ A lean, lemony Greek-style chicken and pasta soup built on unsalted bone broth. 
 **Instructions:**
 
 1. Brown the ground chicken in a dry frypan over medium-high heat, breaking it into small crumbles as it cooks, until it is cooked through and starting to catch on the pan. Season lightly and set aside — 98% fat free breast renders almost nothing, so let it sit undisturbed to build color before you stir
-2. Melt the ghee in a dutch oven over medium-high heat. Add the carrots, celery, and onion
+2. Heat the avocado oil in a dutch oven over medium-high heat. Add the carrots, celery, and onion
 3. Sauté the vegetables until they begin to soften, about 5 minutes. Add the garlic paste and stir continuously just until it becomes fragrant, about 1 minute. Add 2 tsp of the dill along with the oregano, thyme, and cumin and stir another 30 seconds, until they smell toasted — blooming dried herbs in the hot fat pulls far more out of them than dropping them into broth does, and the cumin in particular needs the fat to open up
 4. Add the broth and the bay leaves. Simmer about 5 minutes, or until the vegetables are tender
 5. Stir the bouillon paste and the salt straight into the simmering pot and taste. Kirkland bone broth is nearly unsalted and mild, so the bouillon is doing two jobs here — about half the seasoning and all of the roasted-chicken depth. These amounts are the tested sweet spot; adjust from here rather than starting lower
@@ -55,7 +55,7 @@ A lean, lemony Greek-style chicken and pasta soup built on unsalted bone broth. 
 - Farro instead of pasta: use 200g (about 1 cup) semi-pearled farro in place of the 250g elbows, and add another 240g (1 cup) broth to cover what it drinks. It goes in at step 4 with the broth and herbs, not at step 7 — semi-pearled farro wants 25-30 minutes to come tender with a chew, so start it early and add the chicken at step 6 as written. Lands around 237 cal | 29g protein | 3g fat | 23g carbs per serving. Protein holds because the extra cup of broth backfills what the lower-protein grain gives up
 - The farro version reads lower in total carbs but is the bigger carb load in practice. Carbe Diem elbows are 43% fiber by weight, so 250g is only about 71g of net carbs; 200g of farro is closer to 123g. If you are watching net carbs rather than calories, the pasta is the version to make. What farro buys you is texture — it holds a distinct grain for days where the pasta goes soft by day 2, and the starch it sheds gives the broth some body, which is a fair stand-in for the egg this recipe skips
 - About 11g of the 29g protein per serving is collagen from the bone broth, which is incomplete. Against a leucine target the real figure is closer to 17g — the chicken and pasta are doing the useful work
-- Ghee is the only added fat and there is only 14g of it. Olive oil works identically if that is what is open; the dish is lean enough that neither choice moves the macro line much
+- Avocado oil is the only added fat and there is only 14g of it. Olive oil works identically if that is what is open; the dish is lean enough that neither choice moves the macro line much
 - 23g bouillon and 7g salt is the tested spot. That is roughly 5,360mg of added sodium against 5,510mg for the 14g of straight salt this started as, so it lands within about 3% — call it sodium-neutral, near 800mg per serving all in. 6g salt also tastes seasoned and saves about 400mg across the pot, which is the version to make if the sodium number matters more than the last bit of pop
 - The split is deliberate — bouillon runs 680mg sodium per tsp against 393mg per gram of salt, so the paste and the salt land within a couple hundred milligrams of each other, about half the seasoning apiece. Pushing the bouillon further and dropping the salt entirely gets you the same sodium, but Better Than Bouillon is roast-forward enough that past about 5 tsp the soup stops tasting of lemon and dill and starts tasting of bouillon
 - No bouillon in the house? Go back to 14g sea salt and nothing else — the full 14g, not 7g, since without the glutamates propping it up the soup needs the salt back. You lose the savory backbone but not the dish, and it drops about 7 cal per serving

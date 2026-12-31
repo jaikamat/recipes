@@ -1,11 +1,11 @@
 ### Garlic Herb Sous Vide Chicken Breast
 
 **Servings:** 2 (about 250g each)
-**Per serving:** 396 cal | 57g protein | 17g fat | 1g carbs
+**Per serving:** 395 cal | 57g protein | 17g fat | 1g carbs
 
 Sous vide at 146.5°F, seasoned entirely with dried spices — no sprigs to fish out
 of the bag, and garlic powder instead of fresh cloves, which turn harsh over a
-long bath. Finished with a hard butter sear.
+long bath. Finished with a hard sear.
 
 **Ingredients:**
 
@@ -23,7 +23,7 @@ _Chicken:_
 
 - 500g chicken breast (2 thick breasts)
 - 9g olive oil
-- 14g butter
+- 11g avocado oil
 
 **Instructions:**
 
@@ -34,7 +34,7 @@ _Chicken:_
 5. Cook 2 hours for thick breasts (1.5 inches or more at the fat end), or 1 hour for standard breasts around 1 inch
 6. Pull the bag and get the chicken out immediately — don't let it sit in the bag, which traps steam against the surface and works against the sear
 7. Pat both sides completely dry, right down to a matte surface. Moisture is the only thing standing between you and a crust
-8. Heat butter in a skillet over medium-high until it stops foaming and smells nutty, then sear 30-60 seconds per side, pressing down lightly for full contact
+8. Heat the avocado oil in a skillet over medium-high until it shimmers, then sear 30-60 seconds per side, pressing down lightly for full contact
 9. Rest 1-2 minutes off the heat, then slice and serve
 
 **Freeze:** Best raw — season and bag through step 4, then freeze the sealed bag flat on a sheet pan so it sets as an even slab. Once solid, stack upright in the freezer for up to 3 months. Cooked breasts also freeze: ice-bath the sealed bag for 20 minutes straight out of the water bath, then freeze unseared.

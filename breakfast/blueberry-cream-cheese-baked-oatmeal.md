@@ -1,8 +1,8 @@
 ### High-Protein Blueberry Cream Cheese Baked Oatmeal
 
 **Servings:** 8
-**Per serving:** 489 cal | 23g protein | 17g fat | 62g carbs
-**Per 100g:** 200 cal | 9g protein | 7g fat | 25g carbs (~244g per serving)
+**Per serving:** 488 cal | 24g protein | 15g fat | 63g carbs
+**Per 100g:** 200 cal | 10g protein | 6g fat | 26g carbs (~244g per serving)
 
 Individual Souper Cube portions with Fairlife milk and whey for a serious protein boost.
 
@@ -14,7 +14,7 @@ _Oat mixture:_
 - 2 scoops vanilla whey protein
 - 4 egg whites
 - 55g (1/4 cup) brown sugar
-- 42g (3 TBSP) butter, melted
+- 34g (2 1/2 TBSP) avocado oil
 - 4 tsp vanilla extract
 - 1.5 tsp baking powder
 - 1 tsp sea salt
@@ -29,7 +29,7 @@ _Cream cheese swirl:_
 **Instructions:**
 
 1. Whisk whey protein powder into Fairlife milk in a large bowl until fully dissolved with no clumps. This works best if the milk is at room temperature
-2. Add oats, brown sugar, baking powder, salt, egg whites, melted butter, bourbon, and frozen blueberries to the milk mixture. Stir well to combine
+2. Add oats, brown sugar, baking powder, salt, egg whites, avocado oil, bourbon, and frozen blueberries to the milk mixture. Stir well to combine
 3. Place 8 Souper Cube molds on a rimmed baking sheet for stability. Divide the oat mixture evenly among all 8 molds — they should be about 3/4 full. Let rest for 15 minutes to allow the oats to absorb the liquid
 4. Preheat oven to 350°F while the oats rest
 5. In the now-empty bowl, beat softened neufchatel, sugar, and egg whites with a whisk until completely smooth

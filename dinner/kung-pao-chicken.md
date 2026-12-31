@@ -2,8 +2,8 @@
 
 TODO: Evaluate this one once because Claude generated it, I haven't created it yet
 **Servings:** 4
-**Per serving:** 383 cal | 31g protein | 20g fat | 18g carbs
-**Per 100g:** 239 cal | 19g protein | 13g fat | 11g carbs (~160g per serving)
+**Per serving:** 401 cal | 32g protein | 21g fat | 20g carbs
+**Per 100g:** 251 cal | 20g protein | 13g fat | 12g carbs (~160g per serving)
 
 **Ingredients:**
 
@@ -27,7 +27,7 @@ _Sauce:_
 
 _Stir-fry:_
 
-- 30g ghee (high smoke point for stir-frying)
+- 30g avocado oil (high smoke point for stir-frying)
 - 8-10 dried red chiles, snipped and seeds shaken out
 - 2g Szechuan peppercorns
 - 10g garlic paste
@@ -39,8 +39,8 @@ _Stir-fry:_
 
 1. Combine chicken with marinade ingredients in a bowl. Set aside for 15-20 minutes
 2. Whisk all sauce ingredients together in a small bowl
-3. Heat ghee in a large pan or wok over high heat. Add chicken in a single layer and sear until browned, 2-3 minutes per side. Remove and set aside
-4. Add more ghee if needed. Fry dried chiles and Szechuan peppercorns for 30 seconds until fragrant (don't let them burn)
+3. Heat the avocado oil in a large pan or wok over high heat. Add chicken in a single layer and sear until browned, 2-3 minutes per side. Remove and set aside
+4. Add more avocado oil if needed. Fry dried chiles and Szechuan peppercorns for 30 seconds until fragrant (don't let them burn)
 5. Add garlic, ginger, and white parts of scallions. Stir for 30 seconds
 6. Return chicken to pan. Pour in sauce and toss until it thickens and coats the chicken, about 1 minute
 7. Add peanuts and green parts of scallions. Toss briefly and serve immediately

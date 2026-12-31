@@ -14,7 +14,7 @@ _Stew:_
 - 14g (about 1 TBSP) sea salt, divided
 - 2 tsp black pepper
 - 45ml (3 TBSP) olive oil
-- 42g (3 TBSP) butter
+- 34g (2 1/2 TBSP) avocado oil
 - 200g (1 large) onion, rough chopped
 - 200g (2-3 ribs) celery, diced
 - 16g (1 TBSP) garlic paste
@@ -37,7 +37,7 @@ _Finish:_
 1. Season the chicken all over with about 10g of the sea salt and 1 tsp of the black pepper. Doing this the night before and leaving it uncovered in the fridge is a real upgrade — the salt works into the meat instead of sitting on the surface
 2. Heat the oven to 325°F with a rack in the lower middle. Heat the olive oil in a 5-quart braiser or wide Dutch oven over just above medium until it shimmers and is barely smoking
 3. Sear the chicken in two batches, 4-6 minutes per side, until deeply browned. The pieces shrink, so you can crowd them a little, but the further apart they start the better the color. Move each batch and its juices to a plate and tent with foil. A wide braiser beats a tall Dutch oven here — the extra bottom surface is what gets this done in two batches instead of three
-4. Drop the heat to just under medium. Add the onion and celery, the butter, and a pinch of the remaining salt. The salt pulls water out of the vegetables, and that water is what lets you scrape the fond off the bottom with the flat edge of a wooden spoon. Cook about 10 minutes, until very soft but barely colored — if the pot darkens faster than the vegetables release moisture, add a TBSP of water and keep scraping
+4. Drop the heat to just under medium. Add the onion and celery, the avocado oil, and a pinch of the remaining salt. The salt pulls water out of the vegetables, and that water is what lets you scrape the fond off the bottom with the flat edge of a wooden spoon. Cook about 10 minutes, until very soft but barely colored — if the pot darkens faster than the vegetables release moisture, add a TBSP of water and keep scraping
 5. Stir in the garlic paste and cook 1-2 minutes, until fragrant
 6. Sprinkle the flour over everything and stir constantly for about a minute, until no dry white spots remain
 7. Turn the heat to high and pour in the wine. Scrape the bottom for 20-30 seconds and move quickly — it goes from liquid to thick paste fast. Whisk in the bone broth, bring to a boil, and scrape once more until the bottom of the pot is smooth
