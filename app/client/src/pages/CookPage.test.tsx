@@ -62,6 +62,16 @@ describe('CookPage', () => {
     expect(currentStep()).toContain('Add the sauce');
   });
 
+  test('a key press while recipes are loading keeps the saved step', async () => {
+    window.sessionStorage.setItem('cook.step.dinner/test-recipe', '1');
+    renderCookPage();
+    expect(screen.getByText('Loading…')).toBeInTheDocument();
+    fireEvent.keyDown(window, { key: 'ArrowRight' });
+
+    await screen.findByText(/Add the sauce/);
+    expect(currentStep()).toContain('Add the sauce');
+  });
+
   test('batch size scales parsed ingredients, leaves unparsed verbatim', async () => {
     renderCookPage();
     await screen.findByText(/454g \(1 lb\) ground turkey/);

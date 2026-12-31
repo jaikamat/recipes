@@ -61,7 +61,11 @@ export default function CookPage() {
   );
 
   const jump = useCallback(
-    (i: number) => setStepIndex(Math.max(0, Math.min(steps.length - 1, i))),
+    (i: number) => {
+      // Still loading: a key press must not overwrite the saved step.
+      if (steps.length === 0) return;
+      setStepIndex(Math.max(0, Math.min(steps.length - 1, i)));
+    },
     [steps.length, setStepIndex],
   );
 
