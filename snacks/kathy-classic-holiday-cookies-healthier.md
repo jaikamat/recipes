@@ -1,7 +1,5 @@
 ### Kathy's Classic Holiday Cookies (Healthier)
 
-TODO: Untested adaptation, bake the test cookies in step 5 first
-
 **Servings:** 36 sandwich cookies
 **Per serving:** 134 cal | 2g protein | 5g fat | 22g carbs
 **Per 100g:** 376 cal | 5g protein | 13g fat | 61g carbs (~36g per sandwich cookie)
