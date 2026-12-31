@@ -395,7 +395,6 @@ export const NUTRITION: Record<string, NutritionEntry> = {
 
   // ---- Nuts & seeds -------------------------------------------------------
   cashew: { cal: 553, p: 18, f: 44, c: 30 },
-  walnut: { cal: 654, p: 15.2, f: 65.2, c: 13.7 }, // English, raw
   'chopped pecan': { cal: 691, p: 9, f: 72, c: 14, density: 0.45 },
   'roasted peanut': { cal: 587, p: 24, f: 50, c: 21 },
   'sliced almond': { cal: 579, p: 21, f: 50, c: 22, density: 0.38 },
