@@ -53,7 +53,7 @@ Dairy is a minor, swappable component — flavor stays close to the original.
 
 | Recipe | Dairy present | Swap |
 |---|---|---|
-| **breakfast/apple-pie-oatmeal** | Butter (3 TBSP) | Olive oil, coconut oil, or dairy-free butter. |
+| **breakfast/seared-apple-maple-oatmeal** | Milk (2 cups) | Unsweetened oat or pea milk. |
 | **dinner/mapo-tofu** | Ghee | Neutral/olive oil (use a high-smoke-point oil for the chile bloom). |
 | **dinner/kung-pao-chicken** | Ghee | Neutral oil for stir-frying. |
 | **dinner/turkey-bao-buns** | Ghee (14g, dough) | Neutral oil. |
@@ -149,7 +149,7 @@ Make as-is (just confirm the noted labels).
 
 | Recipe | What to change | Effort |
 |---|---|---|
-| **breakfast/apple-pie-oatmeal** | Butter → coconut oil or olive oil. | Trivial |
+| **breakfast/seared-apple-maple-oatmeal** | Milk → oat or pea milk (not soy milk). | Trivial |
 | **snacks/high-protein-peanut-butter-spread** | Whey → **pea** protein (not soy isolate). | Trivial |
 | **dinner/one-pan-spaghetti** | Omit parmesan or use nutritional yeast. | Trivial |
 | **snacks/saffron-chai** | Milk → oat or coconut milk (not soy milk). | Trivial |

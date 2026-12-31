@@ -108,6 +108,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
 
   // ---- Oils & fats --------------------------------------------------------
   'olive oil': { cal: 884, p: 0, f: 100, c: 0, density: 0.91 },
+  'avocado oil': { cal: 884, p: 0, f: 100, c: 0, density: 0.91 },
   shortening: { cal: 884, p: 0, f: 100, c: 0, density: 0.81 },
   'canola oil': { cal: 884, p: 0, f: 100, c: 0, density: 0.92 },
   'sesame oil': { cal: 884, p: 0, f: 100, c: 0, density: 0.92 },
@@ -237,6 +238,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   'hot sauce': { cal: 11, p: 0.5, f: 0.4, c: 1.8, density: 1 },
   'white vinegar': { cal: 18, p: 0, f: 0, c: 0, density: 1 },
   'rice vinegar': { cal: 18, p: 0, f: 0, c: 0.5, density: 1 },
+  'apple cider vinegar': { cal: 21, p: 0, f: 0, c: 0.9, density: 1 },
   'chili crisp': { cal: 520, p: 7, f: 50, c: 13, density: 0.9, lowConfidence: true }, // oil-based; brand varies
   'light coconut milk': { cal: 64, p: 0, f: 5.8, c: 2.6, density: 0.99 }, // canned, light (~50 cal per 1/3 cup)
   'coconut milk': { cal: 197, p: 2, f: 21, c: 2.8, density: 0.98 }, // canned, full-fat
@@ -375,7 +377,6 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   banana: { cal: 89, p: 1.1, f: 0.3, c: 23, piece: 118 },
   'ripe banana': { cal: 89, p: 1.1, f: 0.3, c: 23, piece: 118 },
   apple: { cal: 52, p: 0.3, f: 0.2, c: 13.8, piece: 182 }, // raw, with skin
-  'small apples or 3 large': { cal: 52, p: 0.3, f: 0.2, c: 14, piece: 150 },
   // canned, unsweetened (not pie filling); piece = 15 oz can
   'pumpkin puree': { cal: 34, p: 1.1, f: 0.3, c: 8.1, density: 1.02, piece: 425 },
   'fresh blackberry': { cal: 43, p: 1.4, f: 0.5, c: 10, density: 0.6 },
@@ -394,6 +395,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
 
   // ---- Nuts & seeds -------------------------------------------------------
   cashew: { cal: 553, p: 18, f: 44, c: 30 },
+  walnut: { cal: 654, p: 15.2, f: 65.2, c: 13.7 }, // English, raw
   'chopped pecan': { cal: 691, p: 9, f: 72, c: 14, density: 0.45 },
   'roasted peanut': { cal: 587, p: 24, f: 50, c: 21 },
   'sliced almond': { cal: 579, p: 21, f: 50, c: 22, density: 0.38 },
