@@ -1,8 +1,8 @@
 ### Sausage, Egg, and Cheese Savory Baked Oatmeal
 
 **Servings:** 6
-**Per serving:** 581 cal | 41g protein | 27g fat | 43g carbs
-**Per 100g:** 200 cal | 14g protein | 9g fat | 15g carbs (~290g per serving)
+**Per serving:** 583 cal | 45g protein | 26g fat | 44g carbs
+**Per 100g:** 201 cal | 16g protein | 9g fat | 15g carbs (~290g per serving)
 
 A savory, high-protein baked oatmeal with homemade breakfast sausage, peppers, and cheddar.
 
