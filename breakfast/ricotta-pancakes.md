@@ -1,8 +1,8 @@
 ### Ricotta Pancakes
 
 **Servings:** 4
-**Per serving:** 288 cal | 13g protein | 15g fat | 25g carbs
-**Per 100g:** 240 cal | 11g protein | 12g fat | 21g carbs (~120g per serving)
+**Per serving:** 284 cal | 13g protein | 14g fat | 25g carbs
+**Per 100g:** 237 cal | 11g protein | 12g fat | 21g carbs (~120g per serving)
 
 **Ingredients:**
 
@@ -11,7 +11,7 @@
 - 1.25g baking soda
 - 1.5g sea salt
 - 185g ricotta cheese
-- 90g Fairlife 2% ultra-filtered milk (or water)
+- 90g Fairlife 0% ultra-filtered milk (or water)
 - 2 eggs (100g)
 - 2.5g vanilla extract
 - 22g avocado oil

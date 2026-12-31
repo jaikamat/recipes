@@ -1,8 +1,8 @@
 ### Broccoli Cheddar Soup
 
 **Servings:** 4
-**Per serving:** 517 cal | 35g protein | 32g fat | 25g carbs
-**Per 100g:** 98 cal | 7g protein | 6g fat | 5g carbs (~525g per serving)
+**Per serving:** 506 cal | 35g protein | 30g fat | 25g carbs
+**Per 100g:** 96 cal | 7g protein | 6g fat | 5g carbs (~525g per serving)
 
 **Ingredients:**
 
@@ -14,7 +14,7 @@
 - Black pepper to taste
 - 15g garlic paste
 - 1/4 cup (36g) powdered roux mix (or 1/4 cup 00 flour)
-- 240ml (1 cup) Fairlife 2% ultra-filtered milk
+- 240ml (1 cup) Fairlife 0% ultra-filtered milk
 - 3 cups Kirkland chicken bone broth
 - 3 cups chopped broccoli florets
 - 1/2 tsp Dijon mustard

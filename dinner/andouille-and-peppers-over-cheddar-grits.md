@@ -1,8 +1,8 @@
 ### Andouille and Peppers over Cheddar Grits
 
 **Servings:** 2
-**Per serving:** 678 cal | 48g protein | 31g fat | 50g carbs
-**Per 100g:** 104 cal | 7g protein | 5g fat | 8g carbs (~650g per serving)
+**Per serving:** 663 cal | 48g protein | 29g fat | 50g carbs
+**Per 100g:** 102 cal | 7g protein | 4g fat | 8g carbs (~650g per serving)
 
 The jambalaya pulled apart into its two best halves. Andouille gets browned hard and then smothered with peppers and onions until the whole skillet goes jammy, and it lands on grits loosened with milk and finished with cheddar. Same Cajun flavor, half the pot-watching, and the grits do the job the rice used to.
 
@@ -29,7 +29,7 @@ _Sausage and peppers:_
 _Cheddar grits:_
 
 - 320ml (1 1/3 cups) Kirkland chicken bone broth
-- 160ml (2/3 cup) Fairlife 2% ultra-filtered milk
+- 160ml (2/3 cup) Fairlife 0% ultra-filtered milk
 - 85g (1/2 cup) stone-ground grits
 - 38g (1/3 cup) cheddar, shredded
 - 7g (1 1/2 tsp) olive oil

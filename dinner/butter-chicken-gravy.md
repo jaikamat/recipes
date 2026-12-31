@@ -1,8 +1,8 @@
 ### Butter Chicken Gravy
 
 **Servings:** 4
-**Per serving:** 229 cal | 4g protein | 17g fat | 18g carbs
-**Per 100g:** 115 cal | 2g protein | 9g fat | 9g carbs (~200g per serving)
+**Per serving:** 227 cal | 4g protein | 17g fat | 18g carbs
+**Per 100g:** 114 cal | 2g protein | 8g fat | 9g carbs (~200g per serving)
 
 A rich, creamy butter chicken gravy. Pair with chili chicken meatballs for a complete meal.
 
@@ -17,7 +17,7 @@ A rich, creamy butter chicken gravy. Pair with chili chicken meatballs for a com
 - 1/2 tsp garam masala
 - 1 tsp kasoori methi, plus extra for garnish
 - 2.5 TBSP butter, divided
-- 45ml (3 TBSP) Fairlife 2% ultra-filtered milk
+- 45ml (3 TBSP) Fairlife 0% ultra-filtered milk
 - 1.5 TBSP white vinegar
 - Sea salt to taste
 - Olive oil for cooking

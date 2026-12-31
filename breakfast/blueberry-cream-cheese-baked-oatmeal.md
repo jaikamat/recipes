@@ -1,8 +1,8 @@
 ### High-Protein Blueberry Cream Cheese Baked Oatmeal
 
 **Servings:** 8
-**Per serving:** 488 cal | 24g protein | 15g fat | 63g carbs
-**Per 100g:** 200 cal | 10g protein | 6g fat | 26g carbs (~244g per serving)
+**Per serving:** 466 cal | 24g protein | 13g fat | 63g carbs
+**Per 100g:** 191 cal | 10g protein | 5g fat | 26g carbs (~244g per serving)
 
 Individual Souper Cube portions with Fairlife milk and whey for a serious protein boost.
 
@@ -10,7 +10,7 @@ Individual Souper Cube portions with Fairlife milk and whey for a serious protei
 
 _Oat mixture:_
 - 360g (4 cups) rolled oats
-- 960ml (4 cups) Fairlife 2% ultra-filtered milk
+- 960ml (4 cups) Fairlife 0% ultra-filtered milk
 - 2 scoops vanilla whey protein
 - 4 egg whites
 - 55g (1/4 cup) brown sugar

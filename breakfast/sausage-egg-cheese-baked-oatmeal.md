@@ -1,8 +1,8 @@
 ### Sausage, Egg, and Cheese Savory Baked Oatmeal
 
 **Servings:** 6
-**Per serving:** 572 cal | 42g protein | 26g fat | 39g carbs
-**Per 100g:** 197 cal | 14g protein | 9g fat | 13g carbs (~290g per serving)
+**Per serving:** 581 cal | 41g protein | 27g fat | 43g carbs
+**Per 100g:** 200 cal | 14g protein | 9g fat | 15g carbs (~290g per serving)
 
 A savory, high-protein baked oatmeal with homemade breakfast sausage, peppers, and cheddar.
 
@@ -16,7 +16,7 @@ _Oatmeal:_
 - 240g (3 cups) rolled oats
 - 40g (1/2 cup) oat flour
 - 6 eggs
-- 480ml (2 cups) Fairlife 2% ultra-filtered milk
+- 480ml (2 cups) Fairlife 0% ultra-filtered milk
 - 226g (1 cup) 0% cottage cheese
 - 113g (1 cup) cheddar
 - 1 tsp baking powder

@@ -1,8 +1,8 @@
 ### Chile and Black Pepper Pasta
 
 **Servings:** 4
-**Per serving:** 460 cal | 31g protein | 19g fat | 85g carbs
-**Per 100g:** 131 cal | 9g protein | 5g fat | 24g carbs (~350g per serving)
+**Per serving:** 455 cal | 30g protein | 18g fat | 85g carbs
+**Per 100g:** 130 cal | 9g protein | 5g fat | 24g carbs (~350g per serving)
 
 Adapted from Andy Baraghani's fresh lemon and chile pasta, with the lemon dropped and the pepper raised to carry it instead. Creamy and spicy — olive oil, serrano, black pepper, and parmesan come together in minutes. Closer to a chile cacio e pepe than the original.
 
@@ -14,7 +14,7 @@ Adapted from Andy Baraghani's fresh lemon and chile pasta, with the lemon droppe
 - 1 small serrano chile, thinly sliced
 - 1.5 tsp black pepper, freshly ground
 - 30g (2 TBSP) white cooking wine
-- 120ml (1/2 cup) Fairlife 2% ultra-filtered milk
+- 120ml (1/2 cup) Fairlife 0% ultra-filtered milk
 - 2-3g (1/2 tsp) sodium citrate
 - 130g (4.5 oz) parmesan, plus more for serving
 - Sea salt to taste
