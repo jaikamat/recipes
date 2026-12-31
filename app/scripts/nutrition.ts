@@ -140,6 +140,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   farro: { cal: 362, p: 12.8, f: 2.1, c: 72.3, density: 0.79 },
   'basmati rice': { cal: 365, p: 7.5, f: 0.6, c: 80, density: 0.85 }, // dry
   'uncooked basmati rice': { cal: 365, p: 7.5, f: 0.6, c: 80, density: 0.85 },
+  'short-grain white rice': { cal: 358, p: 6.5, f: 0.5, c: 79, density: 0.85 }, // dry
   polenta: { cal: 362, p: 8, f: 2, c: 79, density: 0.65 }, // dry cornmeal
   // Dry stone-ground grits, whole-grain white corn. 1 cup ≈ 170g.
   'stone-ground grits': { cal: 365, p: 8.5, f: 2.5, c: 76, density: 0.68, lowConfidence: true },
@@ -238,6 +239,7 @@ export const NUTRITION: Record<string, NutritionEntry> = {
   'hot sauce': { cal: 11, p: 0.5, f: 0.4, c: 1.8, density: 1 },
   'white vinegar': { cal: 18, p: 0, f: 0, c: 0, density: 1 },
   'rice vinegar': { cal: 18, p: 0, f: 0, c: 0.5, density: 1 },
+  'cooking sake': { cal: 100, p: 0.3, f: 0, c: 4, density: 1, lowConfidence: true }, // Morita ryorishu, salted; check label
   'apple cider vinegar': { cal: 21, p: 0, f: 0, c: 0.9, density: 1 },
   'chili crisp': { cal: 520, p: 7, f: 50, c: 13, density: 0.9, lowConfidence: true }, // oil-based; brand varies
   'light coconut milk': { cal: 64, p: 0, f: 5.8, c: 2.6, density: 0.99 }, // canned, light (~50 cal per 1/3 cup)
